@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pepsi | LandingPage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="sec">
+        <header>
+            <a href="#">
+                <img src="logo.png" alt="" class="logo">
+            </a>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Product</a></li>
+                <li><a href="#">Wat`s New</a></li>
+                <li><a href="#">Newslatter</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </header>
+        <div class="content">
+            <div class="textbox">
+                <h2>That`s What<br><span>I like</span></h2>
+                <p>Pepsi is a carbonated soft drink manufactured by PepsiCo. Originally created and developed in 1893 by Caleb Bradham and introduced as Brad's Drink, it was renamed as Pepsi-Cola in 1898, and then shortened to Pepsi in 1961.</p>
+                <a href="#">View All Product</a>
+            </div>
+            <div class="imgbox">
+                <img src="pepsi001.png" alt="">
+            </div>
+        </div>
+        <ul class="thumb">
+            <li><img src="pepsi001.png" onliclick="imgSlide('img/pepsi001'); changeColor('#0062be')"
+            <li><img src="pepsi002.png" onliclick="imgSlide('img/pepsi001'); changeColor('#0062be')"
+            </ul>
+        <ul class="sci">
+            <li><a href="facebook.png"><img src="" alt=""></a></li>
+            <li><a href="instagram.png"><img src="" alt=""></a></li>
+            <li><a href="twitter.png"><img src="" alt=""></a></li>
+        </ul>
+    </section>
+    <script type="text/javascript">
+        function imgSlide(anythig){
+            document.querySelector('.pepsi').src = anythig;
+        }
+        function changeColor(color){
+            const sec = document.querySelector('.sec');
+            sec.style.background = color;
+        }
+    </script>
+</body>
+</html>
